@@ -1,0 +1,6 @@
+# .gitignore
+include
+Lib
+Scripts
+pyvenv.cfg
+src/__pycache__
