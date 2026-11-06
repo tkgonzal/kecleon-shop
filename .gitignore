@@ -4,3 +4,5 @@ Lib
 Scripts
 pyvenv.cfg
 src/__pycache__
+output
+src/.env

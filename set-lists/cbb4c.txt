@@ -1,0 +1,32 @@
+Gem Pack Volume 4
+1,7,7
+1:| Energy,2:| PokeBall,3:| Star Pattern,4:| Rotary Pattern,5:| Master Ball,6:| Stamped,7:| Triple Rare Art Rare
+~~~
+1,Ponyta
+1,Lickitung
+1,Pinsir
+1,Eevee
+1,Paldean Wooper
+1,Torkoal
+1,Relicanth
+1,Grotle
+1,Infernape
+1,Chatot
+1,Probopass
+1,Froslass
+1,Phione
+1,Excadrill
+1,Minccino
+1,Cinccino
+1,Deerling
+1,Sawsbuck
+1,Heliolisk
+1,Litten
+1,Charjabug
+1,Cutiefly
+1,Mudsdale
+1,Meltan
+1,Cramorant
+1,Snom
+1,Enamorus
+1,Flutter Mane

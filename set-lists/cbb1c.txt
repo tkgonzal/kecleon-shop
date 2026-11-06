@@ -1,0 +1,30 @@
+Gem Pack Volume 1
+1,9,9
+1:| Energy,2:| PokeBall,3:| Star Pattern,4:| Rotary Pattern,5:| Master Ball,6:| Shiny Rare,7:| Stamped,8:| Triple Rare Art Rare,9:| Triple Rare Art Rare
+2,8,8
+1:| Energy,2:| PokeBall,3:| Star Pattern,4:| Rotary Pattern,5:| Master Ball,6:| Shiny Rare,7:| Stamped,8:| Triple Rare Art Rare
+3,5,5
+1:| Energy,2:| PokeBall,3:| Star Pattern,4:| Master Ball,5:| Stamped
+4,4,4
+1:Poke Ball | Stamped,2:Great Ball | Stamped,3:Ultra Ball | Stamped,4:Nemona | Triple Rare Art Rare
+5,6,6
+1:Basic Grass Energy | Triple Rare,2:Basic Fire Energy | Triple Rare,3:Basic Water Energy | Triple Rare,4:Basic Grass Energy | Stamped,5:Basic Fire Energy | Stamped,6:Basic Water Energy | Stamped
+~~~
+1,Sprigatito
+2,Floragato
+1,Fuecoco
+2,Crocalor
+1,Quaxly
+2,Quaxwell
+1,Captain Pikachu
+3,Vulpix
+3,Pawmo
+3,Fidough
+3,Sudowoodo
+3,Rockruff
+3,Paldean Wooper
+3,Maschiff
+3,Chansey
+3,Lechonk
+4,
+5,

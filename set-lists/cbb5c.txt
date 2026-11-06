@@ -1,0 +1,32 @@
+Gem Pack Volume 5
+1,7,7
+1:| Energy,2:| PokeBall,3:| Star Pattern,4:| Rotary Pattern,5:| Master Ball,6:| Stamped,7:| Triple Rare Art Rare
+~~~
+1,Captain Pikachu
+1,Hisuian Growlithe
+1,Magneton
+1,Chansey
+1,Horsea
+1,Sunflora
+1,Skarmory
+1,Houndoom
+1,Phanpy
+1,Vibrava
+1,Chimecho
+1,Spheal
+1,Latios
+1,Timburr
+1,Joltik
+1,Stunfisk
+1,Braviary
+1,Vivillon
+1,Raboot
+1,Applin
+1,Milcery
+1,Floragato
+1,Crocalor
+1,Quaxwell
+1,Ceruledge
+1,Wattrel
+1,Cetitan
+1,Tatsugiri
