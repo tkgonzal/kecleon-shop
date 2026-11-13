@@ -29,7 +29,7 @@ class KecleonShop:
     _DEFAULT_SHIPPING_PROFILE = os.getenv("SHIPPING_PROFILE")
     _DEFAULT_RETURN_PROFILE = os.getenv("RETURN_PROFILE")
     _DEFAULT_PAYMENT_PROFILE = os.getenv("PAYMENT_PROFILE")
-    _DEFAULT_GAME = "Pokemon"
+    _DEFAULT_GAME = "Pokemon TCG"
     _DEFAULT_CHARACTER = "Pikachu"
     _DEFAULT_AGE_LEVEL = "6+"
     _DEFAULT_MANUFACTURER = "Nintendo"
