@@ -21,17 +21,19 @@ class KecleonShop:
     _DEFAULT_QUANTITY = 0
     _DEFAULT_CONDITION_ID = "4000-Ungraded"
     _DEFAULT_CARD_CONDITION = "Near mint or better - (ID: 400010)"
-    _DEFAULT_DESCRIPTION_PART_1 = "Finish your masterset!\nPokemon TCG "
-    _DEFAULT_DESCRIPTION_PART_2 = " Singles [US STOCK]\nSame day shipping before 12PST\nStock photos used, all shipped cards will be Near Mint"
+    _DEFAULT_DESCRIPTION_PART_1 = "Finish your masterset!\nPokémon TCG "
+    _DEFAULT_DESCRIPTION_PART_2 = " Singles [US STOCK]\n💞 Same day shipping before 12PST\n💞 Stock photos used, all shipped cards will be Near Mint"
     _DEFAULT_FORMAT = "FixedPrice"
     _DEFAULT_DURATION = "GTC"
     _DEFAULT_LOCATION = os.getenv("LOCATION")
     _DEFAULT_SHIPPING_PROFILE = os.getenv("SHIPPING_PROFILE")
     _DEFAULT_RETURN_PROFILE = os.getenv("RETURN_PROFILE")
     _DEFAULT_PAYMENT_PROFILE = os.getenv("PAYMENT_PROFILE")
-    _DEFAULT_GAME = "Pokemon TCG"
+    _DEFAULT_GAME = "Pokémon TCG"
     _DEFAULT_CHARACTER = "Pikachu"
     _DEFAULT_AGE_LEVEL = "6+"
+    _DEFAULT_CARD_TYPE = "Pokémon"
+    _DEFAULT_RARITY = "Common"
     _DEFAULT_MANUFACTURER = "Nintendo"
     _DEFAULT_FINISH = "Holo"
     # delimiter for variation names in "Relationship details"
@@ -168,7 +170,7 @@ class KecleonShop:
         :param cover: an optional arg for the cover photo of the Ebay
         listing, must be a web hosted image
         """
-        with open(outfile, "w", newline="") as of:
+        with open(outfile, "w", newline="", encoding="utf-8") as of:
             shopwriter = csv.writer(of)
             shopwriter.writerow(self._HEADERS[:self._HEADER_CUTOFF])
             shopwriter.writerow([
@@ -265,11 +267,11 @@ class KecleonShop:
                 # C:Speciality
                 "",
                 # C:Card Type
-                "",
+                self._DEFAULT_CARD_TYPE,
                 # C:Set
                 sl.get_name(),
                 # C:Rarity
-                "",
+                self._DEFAULT_RARITY,
                 # C:Features
                 "",
                 # C:Manufacturer
