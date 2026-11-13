@@ -1,0 +1,32 @@
+Gem Pack Volume 7 
+1,7,7
+1:- Energy,2:- PokeBall,3:- Star Pattern,4:- Rotary Pattern,5:- Master Ball,6:- Stamped,7:- Triple Rare Art Rare
+~~~
+1,Team Rocket's Raticate
+1,Team Rocket's Meowth
+1,Misty's Psyduck
+1,Rapidash
+1,Team Rocket's Weezing
+1,Misty's Lapras
+1,Ethan's Typhlosion
+1,Furret
+1,Team Rocket's Murkrow
+1,Team Rocket's Wobuffet
+1,Swinub
+1,Team Rocket's Houndoom
+1,Blaziken
+1,Clamperl
+1,Steven's Beldum
+1,Cynthia's Roserade
+1,Shaymin
+1,Crustle
+1,N's Zorua
+1,Lillie's Ribombee
+1,Lycanroc
+1,Arven's Greedent
+1,Team Rocket's Orbeetle
+1,Hop's Wooloo
+1,Marnie's Morpeko
+1,Team Rocket's Spidops
+1,Iono's Kolowattrel
+1,Hydrapple

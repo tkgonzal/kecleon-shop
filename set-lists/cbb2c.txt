@@ -1,12 +1,12 @@
 Gem Pack Volume 2
 1,15,15
-1:| Energy,2:| Energy,3:| PokeBall,4:| PokeBall,5:| Star Pattern,6:| Star Pattern,7:| Rotary Pattern,8:| Rotary Pattern,9:| Master Ball,10:| Master Ball,11:| Stamped,12:| Stamped,13:V | Rare,14:VMAX | Triple Rare,15:| Triple Rare Art Rare
+1:- Energy,2:- Energy,3:- PokeBall,4:- PokeBall,5:- Star Pattern,6:- Star Pattern,7:- Rotary Pattern,8:- Rotary Pattern,9:- Master Ball,10:- Master Ball,11:- Stamped,12:- Stamped,13:V - Rare,14:VMAX - Triple Rare,15:- Triple Rare Art Rare
 2,14,14
-1:| Energy,2:| Energy,3:| PokeBall,4:| PokeBall,5:| Star Pattern,6:| Star Pattern,7:| Rotary Pattern,8:| Rotary Pattern,9:| Master Ball,10:| Master Ball,11:| Stamped,12:| Stamped,13:V | Rare,14:VMAX | Triple Rare
+1:- Energy,2:- Energy,3:- PokeBall,4:- PokeBall,5:- Star Pattern,6:- Star Pattern,7:- Rotary Pattern,8:- Rotary Pattern,9:- Master Ball,10:- Master Ball,11:- Stamped,12:- Stamped,13:V - Rare,14:VMAX - Triple Rare
 3,4,4
-1:PokeBall | Stamped,2:Level Ball | Stamped,3:Quick Ball | Stamped,4:Penny | Triple Rare Art Rare
+1:PokeBall - Stamped,2:Level Ball - Stamped,3:Quick Ball - Stamped,4:Penny - Triple Rare Art Rare
 4,6,6
-1:Basic Lightning Energy | Triple Rare,2:Basic Psychic Energy | Triple Rare,3:Basic Darkness Energy | Triple Rare,4:Basic Lightning Energy | Stamped,5:Basic Psychic Energy | Stamped,6:Basic Darkness Energy | Stamped
+1:Basic Lightning Energy - Triple Rare,2:Basic Psychic Energy - Triple Rare,3:Basic Darkness Energy - Triple Rare,4:Basic Lightning Energy - Stamped,5:Basic Psychic Energy - Stamped,6:Basic Darkness Energy - Stamped
 ~~~
 1,Eevee
 2,Vaporeon

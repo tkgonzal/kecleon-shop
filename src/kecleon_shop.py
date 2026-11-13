@@ -12,21 +12,23 @@ load_dotenv()
 class KecleonShop:
     # values for rows after headers
     _DEFAULT_ACTION = "Add"
-    _DEFAULT_CUSTOM_LABEL_SKU = 183454
+    _DEFAULT_CATEGORY_ID = 183454
     _DEFAULT_CATEGORY = "/Toys & Hobbies/Collectible Card Games/CCG Individual Cards"
     _DEFAULT_TITLE_FORMAT = " Singles Near Mint | Pick Your Card | US Seller"
     _DEFAULT_RELATIONSHIP = "Variation"
     _DEFAULT_PRICE = 1.47
+    _DEFAULT_PARENT_QUANTITY = 0
     _DEFAULT_QUANTITY = 0
     _DEFAULT_CONDITION_ID = "4000-Ungraded"
-    _DEFAULT_CARD_CONDITION = "Ungraded - Near mint or better: Not in original packaging or professionally graded"
+    _DEFAULT_CARD_CONDITION = "Near mint or better - (ID: 400010)"
     _DEFAULT_DESCRIPTION_PART_1 = "Finish your masterset!\nPokemon TCG "
     _DEFAULT_DESCRIPTION_PART_2 = " Singles [US STOCK]\nSame day shipping before 12PST\nStock photos used, all shipped cards will be Near Mint"
     _DEFAULT_FORMAT = "FixedPrice"
     _DEFAULT_DURATION = "GTC"
     _DEFAULT_LOCATION = os.getenv("LOCATION")
-    _DEFAULT_SHIPPING_PROFILE = ""
-    _DEFAULT_RETURN_PROFILE = ""
+    _DEFAULT_SHIPPING_PROFILE = os.getenv("SHIPPING_PROFILE")
+    _DEFAULT_RETURN_PROFILE = os.getenv("RETURN_PROFILE")
+    _DEFAULT_PAYMENT_PROFILE = os.getenv("PAYMENT_PROFILE")
     _DEFAULT_GAME = "Pokemon"
     _DEFAULT_CHARACTER = "Pikachu"
     _DEFAULT_AGE_LEVEL = "6+"
@@ -39,7 +41,7 @@ class KecleonShop:
     # probably don't need all of em but i have em here just in case
     _HEADERS = [
         "*Action(SiteID=US|Country=US|Currency=USD|Version=1193)",
-        "Custom label (SKU)",
+        "Category ID",
         "Category name",
         "Title",
         "Relationship",
@@ -172,8 +174,8 @@ class KecleonShop:
             shopwriter.writerow([
                 # *Action(SiteID=US|Country=US|Currency=USD|Version=1193)
                 self._DEFAULT_ACTION,
-                # Custom label (SKU)
-                self._DEFAULT_CUSTOM_LABEL_SKU,
+                # Category ID
+                self._DEFAULT_CATEGORY_ID,
                 # Category name
                 self._DEFAULT_CATEGORY,
                 # Title
@@ -181,7 +183,7 @@ class KecleonShop:
                 # Relationship
                 "",
                 # Relationship details
-                f"Card={self._make_relationship_details(sl)}",
+                f"{self._make_relationship_details(sl)}",
                 # Schedule Time
                 "",
                 # P:UPC
@@ -191,7 +193,7 @@ class KecleonShop:
                 # Start price
                 self._DEFAULT_PRICE,
                 # Quantity
-                self._DEFAULT_QUANTITY,
+                self._DEFAULT_PARENT_QUANTITY,
                 # Item photo URL
                 cover,
                 # VideoID
@@ -302,10 +304,12 @@ class KecleonShop:
 
         for i in range(len(cardlist)):
             set_no, card_name = cardlist[i]
+            card_info = f"{set_no} {card_name}"
+
             var_row = [
                 # *Action(SiteID=US|Country=US|Currency=USD|Version=1193)
                 "",
-                # Custom label (SKU)
+                # Category ID
                 "",
                 # Category name
                 "",
@@ -314,7 +318,7 @@ class KecleonShop:
                 # Relationship
                 self._DEFAULT_RELATIONSHIP,
                 # Relationship details
-                f"Card={set_no} {card_name}",
+                f"Card={card_info}",
                 # Schedule Time
                 "",
                 # P:UPC
@@ -324,9 +328,9 @@ class KecleonShop:
                 # Start price
                 self._DEFAULT_PRICE,
                 # Quantity
-                self._DEFAULT_QUANTITY,
+                self._DEFAULT_QUANTITY if i else self._DEFAULT_PARENT_QUANTITY,
                 # Item photo URL
-                imgs[i]
+                f"{card_info}={imgs[i]}"
             ]
             var_row.extend([""] * (self._HEADER_CUTOFF - len(var_row)))
             shopwriter.writerow(var_row)
@@ -338,6 +342,6 @@ class KecleonShop:
         delimited in a single string
         """
         return self._DEFAULT_RELATIONSHIP_DETAILS_DELIM.join(
-            [f"{set_no} {card_name}" for set_no, card_name in sl.get_cards()]
+            [f"Card={set_no} {card_name}" for set_no, card_name in sl.get_cards()]
         )
 
