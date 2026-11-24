@@ -19,7 +19,7 @@ class SmeargleSketch:
         """
         response = requests.get(url)
         soup = BeautifulSoup(response.text, self._PARSER)
-        gallery = soup.find(id="gallery")
+        gallery = soup.find("div", class_="pc-set-card-gallery-grid")
         card_imgs = gallery.find_all("img")
         card_img_urls = [card_img["src"] for card_img in card_imgs]
         return card_img_urls
