@@ -1,6 +1,7 @@
-Gem Pack Volume 4
-1,7,7
-1:- Energy,2:- PokeBall,3:- Star Pattern,4:- Rotary Pattern,5:- Master Ball,6:- Stamped,7:- Triple Rare Art Rare
+Gem Pack Vol. 4
+28
+1,6,7
+1:| Energy Holo,2:| PokeBall Holo,3:| Star Pattern Holo,4:| Rotary Pattern Holo,5:| Master Ball Holo,6:| Stamped Holo,7:| Triple Rare Art Rare Holo
 ~~~
 1,Ponyta
 1,Lickitung

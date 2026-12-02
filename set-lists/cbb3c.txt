@@ -1,12 +1,13 @@
-Gem Pack Volume 3
-1,7,7
-1:- Energy,2:- PokeBall,3:- Star Pattern,4:- Rotary Pattern,5:- Master Ball,6:- Stamped,7:ex - Rare
-2,7,7
-1:- Energy,2:- PokeBall,3:- Star Pattern,4:- Rotary Pattern,5:- Master Ball,6:- Stamped,7:- Triple Rare Art Rare
-3,4,4
-1:Super Rod - Stamped,2:Nest Ball - Stamped,3:Switch - Stamped,4:Arven - Triple Rare Art Rare
+Gem Pack Vol. 3
+20
+1,6,7
+1:| Energy Holo,2:| PokeBall Holo,3:| Star Pattern Holo,4:| Rotary Pattern Holo,5:| Master Ball Holo,6:| Stamped Holo,7:ex | Rare Holo
+2,6,7
+1:| Energy Holo,2:| PokeBall Holo,3:| Star Pattern Holo,4:| Rotary Pattern Holo,5:| Master Ball Holo,6:| Stamped Holo,7:| Triple Rare Art Rare Holo
+3,3,4
+1:Super Rod | Stamped Holo,2:Nest Ball | Stamped Holo,3:Switch | Stamped Holo,4:Arven | Triple Rare Art Rare Holo
 4,6,6
-1:Basic Fighting Energy - Triple Rare,2:Basic Metal Energy - Triple Rare,3:Luminous Energy - Triple Rare,4:Basic Fighting Energy - Stamped,5:Basic Metal Energy - Stamped,6:Luminous Energy - Stamped
+1:Basic Fighting Energy | Triple Rare Holo,2:Basic Metal Energy | Triple Rare Holo,3:Luminous Energy | Triple Rare Holo,4:Basic Fighting Energy | Stamped Holo,5:Basic Metal Energy | Stamped Holo,6:Luminous Energy | Stamped Holo
 ~~~
 1,Clefable
 2,Meowth
@@ -27,4 +28,3 @@ Gem Pack Volume 3
 1,Houndstone
 1,Annihilape
 3,
-4,

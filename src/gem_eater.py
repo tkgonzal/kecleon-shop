@@ -24,8 +24,9 @@ class GemEater:
         vars_map = {}
         cards = {}
 
-        with open(set_file, "r") as sf:
+        with open(set_file, "r", encoding="utf-8") as sf:
             name = sf.readline().strip()
+            set_total = int(sf.readline().strip())
 
             while (var_info := sf.readline().strip()) and var_info != self._VAR_DELIM:
                 var_key, var_count, var_total = var_info.split(self._VAR_INFO_DELIM)
@@ -52,9 +53,12 @@ class GemEater:
                 # print(f"set_no = {set_no}, var_key={var_key}, var_count={var_count}, var_total={var_total}, var_dict={var_dict}")
 
                 for var_no in range(var_start, var_count + 1):
-                    # Card Number formatted as [base_set_no][variation_no]/[variation_total] for gem packs
-                    card_no = f"{set_no:02d}{var_no:02d}/{var_total:02d}"
-                    card_var = f"{card_name + ' ' if card_name else ''}{var_dict[var_no]} Holo"
+                    if "Gem Pack" in name:
+                        # Card Number formatted as [base_set_no][variation_no]/[variation_total] for gem packs
+                        card_no = f"{set_no:02d}{var_no:02d}/{var_total:02d}"
+                    else:
+                        card_no = f"{set_no:03d}/{set_total} {var_no:02d}"
+                    card_var = f"{card_name + ' ' if card_name else ''}{var_dict[var_no]}"
                     cards[card_no] = card_var
 
                 set_no += 1
