@@ -151,6 +151,10 @@ class KecleonShop:
         imgs = ss.sketch(url)
 
         if len(imgs) != len(sl.get_cards()):
+            # max_len = max(len(imgs), len(sl.get_cards()))
+            # cards = sl.get_cards()
+            # for i in range(max_len):
+            #     print(cards[i] if i < len(cards) else "None", imgs[i] if i < len(imgs) else "None")
             raise Exception(f"URL to scrape ({url}) does not have the same amount of images as cards in set file ({setfile}).")
         
         self._layout(sl, imgs, outfile, cover)
@@ -306,6 +310,9 @@ class KecleonShop:
 
         for i in range(len(cardlist)):
             set_no, card_name = cardlist[i]
+            if not ("Gem Pack" in sl.get_name()):
+                # For non Gem Pack listings, cut off variation number
+                set_no = set_no[:-3]
             card_info = f"{set_no} {card_name}"
 
             var_row = [
